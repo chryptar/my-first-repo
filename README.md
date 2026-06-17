@@ -11,3 +11,9 @@ A simple project to practice the GitHub PR workflow.
 ```bash
 python hello.py
 ```
+
+## Example output
+
+```
+Hello, world!
+```
